@@ -1,0 +1,13 @@
+source,category,count
+archive/df,0,168308
+archive/df,short,153
+archive/df,excluded spam 2,154148
+archive/df,1,42839
+EduPhish_Kaggle_Package/eduphish_dataset,0,9125
+EduPhish_Kaggle_Package/eduphish_dataset,1,7817
+human-generated/legit,0,1000
+human-generated/phishing,1,1000
+llm-generated/legit,raw 1,1000
+llm-generated/legit,0,1000
+llm-generated/phishing,raw 1,1000
+llm-generated/phishing,1,1000
